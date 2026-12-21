@@ -6,7 +6,7 @@ permalink: /showcase/
 
 ## Showcase
 
-In our knowledge, Unicorn has been used by **125** following products (listed in no particular order).
+In our knowledge, Unicorn has been used by **126** following products (listed in no particular order).
 
 - [Qiling](https://qiling.io): Cross-platform & multi-architecture lightweight sandbox.
 - [udbserver](https://github.com/bet4it/udbserver): A plugin for Unicorn to provide a debug server.
@@ -133,6 +133,7 @@ In our knowledge, Unicorn has been used by **125** following products (listed in
 - [vmrp](https://github.com/zengming00/vmrp): Feature phone 'mrp' format software simulator.
 - [Modelsim-Unicorn](https://github.com/htminuslab/Modelsim-Unicorn): Modelsim/Questa Unicorn integration via the VHDL Foreign Language Interface (FLI).
 - [Speakeasy](https://github.com/mandiant/speakeasy): A portable, modular, binary emulator designed to emulate Windows kernel and user mode malware.
+- [pc98-clean-bios](https://github.com/saitamanistan/pc98-clean-bios): Clean-room NEC PC-98 BIOS and N88-BASIC(86) compatible interpreter with a Unicorn-based PC-98 machine core, CLI (text/Sixel/SDL2), and PySide6 debugger.
 
 ---
 
